@@ -33,7 +33,8 @@ class SectionForm {
 					SpatieMediaLibraryFileUpload::make('photos')->collection('photos')->multiple()->reorderable()->conversion('medium')->panelLayout('grid')->itemPanelAspectRatio(1 / 1)->columnSpanFull()
 						->imageEditor(),
 
-					VideoField::make('video')->label('Vidéo'),
+					// Champ vidéo seulement si jolimardi/filament-video-field est installé : le paquet est optionnel
+					...(class_exists(VideoField::class) ? [VideoField::make('video')->label('Vidéo')] : []),
 
 				])->columns(2)->columnSpanFull(),
 

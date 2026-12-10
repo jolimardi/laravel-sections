@@ -17,6 +17,9 @@
     "require": {
         "php": "^8.1"
     },
+    "suggest": {
+        "jolimardi/filament-video-field": "Champ vidéo du formulaire des sections dans Filament"
+    },
     "extra": {
         "laravel": {
             "providers": [

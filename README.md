@@ -1,7 +1,9 @@
 # Jolimardi - laravel-sections
 
-**Ce package et fait pour fonctionner avec [Filament](https://filamentphp.com/docs/4.x/introduction/installation) et
-`composer require jolimardi/filament-video-field`**
+**Ce package est fait pour fonctionner avec [Filament](https://filamentphp.com/docs/4.x/introduction/installation).**
+
+Le champ vidéo du formulaire des sections n'apparaît que si `jolimardi/filament-video-field` est installé (optionnel) :
+`composer require jolimardi/filament-video-field`
 
 Le CSS pour les sections est disponible sur le [repo Joli Mardi CSS](https://github.com/jolimardi/jolimardi-css/blob/main/layout/sections.css)
 
