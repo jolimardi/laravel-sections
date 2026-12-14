@@ -70,6 +70,15 @@ Pour publier les vues dans votre projet et pourvoir les modifier (dans  `resourc
 php artisan vendor:publish --provider="JoliMardi\MySections\MySectionsServiceProvider" --tag="views"
 ```
 
+## Admin Filament
+
+La resource est publiée dans `app/Filament/Resources/Sections` :
+```bash
+php artisan vendor:publish --provider="JoliMardi\MySections\MySectionsServiceProvider" --tag="filament"
+```
+
+La liste des sections est groupée par page : la page est la partie de la clé avant le point (`home.about` → `home`). Les titres des groupes sont dans la constante `PAGES` de `Tables/SectionsTable.php`, à compléter pour chaque site ; un préfixe absent s'affiche tel quel (`mon-prefixe` → « Mon Prefixe »). Le tri des groupes utilise `SUBSTRING_INDEX` (MySQL / MariaDB).
+
 --- 
 ## Création d'une nouvelle section intégrée à ce package
 
